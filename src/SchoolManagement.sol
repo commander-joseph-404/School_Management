@@ -221,8 +221,8 @@ modifier validLevel(StudentLevel level) {
     {
         Staff storage staff = S_staffs[staffId];
         uint256 amount = staff.salary;
-        require(amount > 0, "SMS: salary not set");
-        require(address(this).balance >= amount, "SMS: insufficient contract balance");
+        require(amount > 0, "Salary not set");
+        require(address(this).balance >= amount, "Insufficient Contract Balance");
 
         address staffWalletAddress = staff.walletAddress;
         staff.paymentStatus = PaymentStatus.PAID;
